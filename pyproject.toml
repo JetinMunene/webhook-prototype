@@ -1,0 +1,22 @@
+[project]
+name = "webhook-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jetin", email = "jetinmunene53@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.141.1",
+    "httpx2>=2.12.0",
+    "pytest>=9.1.1",
+    "uvicorn>=0.52.4",
+]
+
+[project.scripts]
+webhook-learning = "webhook_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
